@@ -10,7 +10,7 @@
 | --: | --- | --- | :-: | --- | --- |
 | 1 | <img src="https://bizpeel.com/media/51/5177334f51d33b4825d043a7a539746fc494bca84fab4b77eb879ebca38f6b8b.png" width="16" height="16" alt=""> [Sleek](https://bizpeel.com/zh/project/sleek) | $10K–&#8288;30K | ▼ | [@mattiapomelli](https://x.com/mattiapomelli) · 16K | 为什么一个做移动 App 界面的 AI 工具，全美自然搜索流量最高的入口却是个免费“绿幕抠图”页？ → [查看 5 个增长打法](https://bizpeel.com/zh/project/sleek) |
 | 2 | <img src="https://bizpeel.com/media/92/92985b58c034ed2c6556187fc2ea82e03b65eb68457641b8b8f6ec2a4e62738a.png" width="16" height="16" alt=""> [CreativeClaw](https://bizpeel.com/zh/project/creativeclaw) | $10K–&#8288;30K | ▲▲ | [@itaydressler](https://x.com/itaydressler) · 440 | 如何防止新用户在第一次视频生成时烧光免费积分？ → [查看 7 个增长打法](https://bizpeel.com/zh/project/creativeclaw) |
-| 3 | <img src="https://bizpeel.com/media/92/92d6f0dea3deda1a8ed0b98a3e90cbc290c04ae16bc47745959d584dc609bb57.png" width="16" height="16" alt=""> [Archifruits.ai](https://bizpeel.com/zh/project/archifruits-ai) | &lt;&nbsp;$10K | ▼ | [@efatiheksi](https://x.com/efatiheksi) · 1.2K | 做设计类 AI 工具的人，能从 Archifruits.ai 的演示视频和定价里直接搬走哪几招？ → [查看 8 个增长打法](https://bizpeel.com/zh/project/archifruits-ai) |
+| 3 | <img src="https://bizpeel.com/media/92/92d6f0dea3deda1a8ed0b98a3e90cbc290c04ae16bc47745959d584dc609bb57.png" width="16" height="16" alt=""> [Archifruits.ai](https://bizpeel.com/zh/project/archifruits-ai) | &lt;&nbsp;$10K | → | [@efatiheksi](https://x.com/efatiheksi) · 1.2K | 做设计类 AI 工具的人，能从 Archifruits.ai 的演示视频和定价里直接搬走哪几招？ → [查看 8 个增长打法](https://bizpeel.com/zh/project/archifruits-ai) |
 | 4 | <img src="https://bizpeel.com/media/20/205e9432ed99c0272a01f9c9d49f744b6c11ec700460ca95a350fbf6eaecf047.png" width="16" height="16" alt=""> [Vectosolve](https://bizpeel.com/zh/project/vectosolve) | &lt;&nbsp;$10K | → | [@go\_to\_rob](https://x.com/go_to_rob) · 190 | 每天只送一次带水印的免费预览，Vectosolve 还做了哪些事让人找到它、愿意付钱？ → [查看 8 个增长打法](https://bizpeel.com/zh/project/vectosolve) |
 | 5 | <img src="https://bizpeel.com/media/a4/a4f753caea870f51e9997c7c089ce01b92d213d518355af7c41a00232dba4188.png" width="16" height="16" alt=""> [ValidateThat](https://bizpeel.com/zh/project/validatethat) | &lt;&nbsp;$10K | ▼ | [@mrryanbyrne](https://x.com/mrryanbyrne) · 62 | 做给 UX 研究员和产品经理的卡片分类工具，ValidateThat 在首页、定价和搜索上各做了什么？ → [查看 7 个增长打法](https://bizpeel.com/zh/project/validatethat) |
 | 6 | <img src="https://bizpeel.com/media/38/38a7ae27148bc9d1198355224a4eac872e43be35428bc239c32175d5b6e7d2d5.jpg" width="16" height="16" alt=""> [Flowmance Templates](https://bizpeel.com/zh/project/flowmance-templates) | &lt;&nbsp;$10K | ▼ | [@denibozo](https://x.com/denibozo) · 520 | 一个卖网站模板的小团队，买家是在哪里第一次遇到 Flowmance 的？ → [查看 8 个增长打法](https://bizpeel.com/zh/project/flowmance-templates) |
@@ -24,4 +24,4 @@
 
 [怎么读这张表](../README.zh-CN.md#怎么读这些表) · [全部分类](../README.zh-CN.md#按分类)
 
-数据截至 2026-11-16。表格内容 © BizPeel，注明出处即可链接或引用。代码采用 [MIT 许可证](../LICENSE)。
+数据截至 2026-11-23。表格内容 © BizPeel，注明出处即可链接或引用。代码采用 [MIT 许可证](../LICENSE)。
