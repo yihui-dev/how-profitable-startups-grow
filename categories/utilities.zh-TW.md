@@ -8,10 +8,10 @@
 
 | # | 創&#8288;業&#8288;公&#8288;司 | MRR | 增&#8288;長 | 創&#8288;始&#8288;人 | 如&#8288;何&#8288;獲&#8288;客&#8288;增&#8288;長？ |
 | --: | --- | --- | :-: | --- | --- |
-| 1 | <img src="https://bizpeel.com/media/4d/4d8bb66630d171adb65d0abdd07bd8b32c9bc28f24826bfc9f4af6b6489267db.jpg" width="16" height="16" alt=""> [Dashla](https://bizpeel.com/zh/project/dashla) | &lt;&nbsp;$10K | ▲ | — | Dashla 2026 年 3 月才上架，之後在商店頁、視頻和社群裡各做了什麼？ → [查看 8 個增長打法](https://bizpeel.com/zh/project/dashla) |
-| 2 | <img src="https://bizpeel.com/media/e2/e228e9347a202d46c918afc891f9fd48a779b55a74ec002e1ed5020a77763f08.png" width="16" height="16" alt=""> [GeoSpoof](https://bizpeel.com/zh/project/geospoof) | &lt;&nbsp;$10K | ▲▲ | — | 免費插件和付費 Pro 如何協同增長？ → [查看 4 個增長打法](https://bizpeel.com/zh/project/geospoof) |
+| 1 | <img src="https://bizpeel.com/media/e2/e228e9347a202d46c918afc891f9fd48a779b55a74ec002e1ed5020a77763f08.png" width="16" height="16" alt=""> [GeoSpoof](https://bizpeel.com/zh/project/geospoof) | &lt;&nbsp;$10K | ▲▲ | — | 免費插件和付費 Pro 如何協同增長？ → [查看 4 個增長打法](https://bizpeel.com/zh/project/geospoof) |
+| 2 | <img src="https://bizpeel.com/media/4d/4d8bb66630d171adb65d0abdd07bd8b32c9bc28f24826bfc9f4af6b6489267db.jpg" width="16" height="16" alt=""> [Dashla](https://bizpeel.com/zh/project/dashla) | &lt;&nbsp;$10K | ▲ | — | Dashla 2026 年 3 月才上架，之後在商店頁、視頻和社群裡各做了什麼？ → [查看 8 個增長打法](https://bizpeel.com/zh/project/dashla) |
 | 3 | <img src="https://bizpeel.com/media/e4/e42750b83c473fea2e1830d1fc87ca4536c87ea27a13f15bdc7c822723ec6fe8.png" width="16" height="16" alt=""> [Price Per Token](https://bizpeel.com/zh/project/price-per-token) | &lt;&nbsp;$10K | ▼ | [@aellman](https://x.com/aellman) · 240 | 首頁那張比價表之外，Price Per Token 還靠哪幾件事把網站做起來？ → [查看 8 個增長打法](https://bizpeel.com/zh/project/price-per-token) |
-| 4 | <img src="https://bizpeel.com/media/e6/e68678e4ae134c3d0633e9937024ae25f472444313329ff0da6b923db6ad25d9.jpg" width="16" height="16" alt=""> [SMSVia](https://bizpeel.com/zh/project/smsvia) | &lt;&nbsp;$10K | → | — | SMSVia 既有網頁版又有手機 App，它的用户是從哪兒第一次看到它的？ → [查看 6 個增長打法](https://bizpeel.com/zh/project/smsvia) |
+| 4 | <img src="https://bizpeel.com/media/e6/e68678e4ae134c3d0633e9937024ae25f472444313329ff0da6b923db6ad25d9.jpg" width="16" height="16" alt=""> [SMSVia](https://bizpeel.com/zh/project/smsvia) | &lt;&nbsp;$10K | ▲▲ | — | SMSVia 既有網頁版又有手機 App，它的用户是從哪兒第一次看到它的？ → [查看 6 個增長打法](https://bizpeel.com/zh/project/smsvia) |
 | 5 | <img src="https://bizpeel.com/media/03/03f08332b8db41003d677dc777cdd69efd87b6f0ddca81cc666f2f75398911bd.png" width="16" height="16" alt=""> [InstantAlert](https://bizpeel.com/zh/project/instantalert) | &lt;&nbsp;$10K | ▲ | [@lexmulier](https://x.com/lexmulier) · 12 | 做 Vinted 這類二手平台工具的獨立開發者，能從 InstantAlert 照搬哪幾步？ → [查看 7 個增長打法](https://bizpeel.com/zh/project/instantalert) |
 | 6 | <img src="https://bizpeel.com/media/32/32c467d5a35743aa5b60fa66dbc94a2b7648cd3769fc211ef97279d9c1092d1e.webp" width="16" height="16" alt=""> [Screen Movie](https://bizpeel.com/zh/project/screen-movie) | &lt;&nbsp;$10K | — | [@soltwagner](https://x.com/soltwagner) · 25K | 創始人手上同時有好幾個產品，Screen Movie 的買家是從哪些地方來的？ → [查看 8 個增長打法](https://bizpeel.com/zh/project/screen-movie) |
 | 7 | <img src="https://bizpeel.com/media/06/0621528bc7f4d647bf2b2b80a969b5f211a5ce3ed4457dad920f088418505e06.png" width="16" height="16" alt=""> [Easy Moving Permits](https://bizpeel.com/zh/project/easy-moving-permits) | — | — | [@powyoudoin](https://x.com/powyoudoin) · 100 | 一個代辦搬家佔道許可的小網站，社媒粉絲寥寥無幾，客户是怎麼找上門的？ → [查看 8 個增長打法](https://bizpeel.com/zh/project/easy-moving-permits) |
@@ -25,4 +25,4 @@
 
 [怎麼讀這張表](../README.zh-TW.md#怎麼讀這些表) · [全部分類](../README.zh-TW.md#按分類)
 
-數據截至 2026-11-23。表格內容 © BizPeel，註明出處即可連結或引用。代碼採用 [MIT 許可證](../LICENSE)。
+數據截至 2026-11-30。表格內容 © BizPeel，註明出處即可連結或引用。代碼採用 [MIT 許可證](../LICENSE)。
