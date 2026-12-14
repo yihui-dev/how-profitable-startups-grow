@@ -8,7 +8,7 @@
 
 | # | 創&#8288;業&#8288;公&#8288;司 | MRR | 增&#8288;長 | 創&#8288;始&#8288;人 | 如&#8288;何&#8288;獲&#8288;客&#8288;增&#8288;長？ |
 | --: | --- | --- | :-: | --- | --- |
-| 1 | <img src="https://bizpeel.com/media/97/97518c0e2943481cbd5d445928edb62cb000ff21952a90d368001552f8ec50f0.png" width="16" height="16" alt=""> [TrustMRR](https://bizpeel.com/zh/project/trustmrr) | $10K–&#8288;30K | → | [@marclou](https://x.com/marclou) · 420K | 免費的收入庫，錢從哪裡來？ → [查看 7 個增長打法](https://bizpeel.com/zh/project/trustmrr) |
+| 1 | <img src="https://bizpeel.com/media/97/97518c0e2943481cbd5d445928edb62cb000ff21952a90d368001552f8ec50f0.png" width="16" height="16" alt=""> [TrustMRR](https://bizpeel.com/zh/project/trustmrr) | $10K–&#8288;30K | ▲▲ | [@marclou](https://x.com/marclou) · 420K | 免費的收入庫，錢從哪裡來？ → [查看 7 個增長打法](https://bizpeel.com/zh/project/trustmrr) |
 | 2 | <img src="https://bizpeel.com/media/02/0215c67725ff0bb153c9467d503269bb63bc7f50ce2e34b9813c41ccf336e776.png" width="16" height="16" alt=""> [Dotmarket.eu - Achat / vente de business web](https://bizpeel.com/zh/project/dotmarket-eu) | $10K–&#8288;30K | ▼ | [@kev1njourdan](https://x.com/kev1njourdan) · 1.7K | 賣家是從哪個入口進來的？ → [查看 7 個增長打法](https://bizpeel.com/zh/project/dotmarket-eu) |
 | 3 | <img src="https://bizpeel.com/media/71/71c9678a5111ac0b0092ebe8a189ce699ae31642fe11cda7bd6e2b4328d74d79.png" width="16" height="16" alt=""> [VendPlacer](https://bizpeel.com/zh/project/vendplacer) | &lt;&nbsp;$10K | ▲▲ | — | 給自動售貨機運營商做選址工具，VendPlacer 如何靠低權重域名拿下大量美國 Google 搜索詞？ → [查看 3 個增長打法](https://bizpeel.com/zh/project/vendplacer) |
 | 4 | <img src="https://bizpeel.com/media/b2/b291fa08ecfe944102e2458057c0ac1fb6a66c759c167fd51bfe439e004aedb1.png" width="16" height="16" alt=""> [PDF Vault](https://bizpeel.com/zh/project/pdf-vault) | &lt;&nbsp;$10K | → | — | PDF Vault 每週上新、每個 PDF 只賣有限幾份授權，來買的人是從哪裡知道它的？ → [查看 6 個增長打法](https://bizpeel.com/zh/project/pdf-vault) |
@@ -25,4 +25,4 @@
 
 [怎麼讀這張表](../README.zh-TW.md#怎麼讀這些表) · [全部分類](../README.zh-TW.md#按分類)
 
-數據截至 2026-12-07。表格內容 © BizPeel，註明出處即可連結或引用。代碼採用 [MIT 許可證](../LICENSE)。
+數據截至 2026-12-14。表格內容 © BizPeel，註明出處即可連結或引用。代碼採用 [MIT 許可證](../LICENSE)。

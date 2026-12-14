@@ -8,7 +8,7 @@
 
 | # | Startup | MRR | Growth | Builder | How it grows? |
 | --: | --- | --- | :-: | --- | --- |
-| 1 | <img src="https://bizpeel.com/media/97/97518c0e2943481cbd5d445928edb62cb000ff21952a90d368001552f8ec50f0.png" width="16" height="16" alt=""> [TrustMRR](https://bizpeel.com/project/trustmrr) | $10K–&#8288;30K | → | [@marclou](https://x.com/marclou) · 420K | A free database: where does the money come from? → [See 7 growth plays](https://bizpeel.com/project/trustmrr) |
+| 1 | <img src="https://bizpeel.com/media/97/97518c0e2943481cbd5d445928edb62cb000ff21952a90d368001552f8ec50f0.png" width="16" height="16" alt=""> [TrustMRR](https://bizpeel.com/project/trustmrr) | $10K–&#8288;30K | ▲▲ | [@marclou](https://x.com/marclou) · 420K | A free database: where does the money come from? → [See 7 growth plays](https://bizpeel.com/project/trustmrr) |
 | 2 | <img src="https://bizpeel.com/media/02/0215c67725ff0bb153c9467d503269bb63bc7f50ce2e34b9813c41ccf336e776.png" width="16" height="16" alt=""> [Dotmarket.eu - Achat / vente de business web](https://bizpeel.com/project/dotmarket-eu) | $10K–&#8288;30K | ▼ | [@kev1njourdan](https://x.com/kev1njourdan) · 1.7K | Which door do sellers come through? → [See 7 growth plays](https://bizpeel.com/project/dotmarket-eu) |
 | 3 | <img src="https://bizpeel.com/media/71/71c9678a5111ac0b0092ebe8a189ce699ae31642fe11cda7bd6e2b4328d74d79.png" width="16" height="16" alt=""> [VendPlacer](https://bizpeel.com/project/vendplacer) | &lt;&nbsp;$10K | ▲▲ | — | Built for vending-machine operators, how does VendPlacer rank for hundreds of US Google keywords on a young domain? → [See 3 growth plays](https://bizpeel.com/project/vendplacer) |
 | 4 | <img src="https://bizpeel.com/media/b2/b291fa08ecfe944102e2458057c0ac1fb6a66c759c167fd51bfe439e004aedb1.png" width="16" height="16" alt=""> [PDF Vault](https://bizpeel.com/project/pdf-vault) | &lt;&nbsp;$10K | → | — | PDF Vault adds new PDFs every week and caps the licences on each. Where do the people who buy them hear about it? → [See 6 growth plays](https://bizpeel.com/project/pdf-vault) |
@@ -25,4 +25,4 @@
 
 [How to read the table](../README.md#how-to-read-the-tables) · [All categories](../README.md#by-category)
 
-Data as of 2026-12-07. Table content © BizPeel, free to link to or quote with attribution. Code under the [MIT License](../LICENSE).
+Data as of 2026-12-14. Table content © BizPeel, free to link to or quote with attribution. Code under the [MIT License](../LICENSE).
