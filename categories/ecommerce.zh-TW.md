@@ -9,7 +9,7 @@
 | # | 創&#8288;業&#8288;公&#8288;司 | MRR | 增&#8288;長 | 創&#8288;始&#8288;人 | 如&#8288;何&#8288;獲&#8288;客&#8288;增&#8288;長？ |
 | --: | --- | --- | :-: | --- | --- |
 | 1 | <img src="https://bizpeel.com/media/fd/fd72c0bda5f16f9d8de77ce907fd432e00bd0c3a705a670ec9d1354280e2d4e6.png" width="16" height="16" alt=""> [Supliful](https://bizpeel.com/zh/project/supliful) | ≥&nbsp;$100K | → | [@MartinLasmanis](https://x.com/MartinLasmanis) · 2.2K | 免費的東西，錢從哪收？ → [查看 7 個增長打法](https://bizpeel.com/zh/project/supliful) |
-| 2 | <img src="https://bizpeel.com/media/90/90d95b58d42ee0f54912847da2a22e32e7c3a0be90b9d79eb011660e9a2d19ec.png" width="16" height="16" alt=""> [BackPedal](https://bizpeel.com/zh/project/backpedal-ltd) | $30K–&#8288;50K | → | [@dunn27\_james](https://x.com/dunn27_james) · 150 | 一個線下服務，客户是從哪找到它的？ → [查看 7 個增長打法](https://bizpeel.com/zh/project/backpedal-ltd) |
+| 2 | <img src="https://bizpeel.com/media/90/90d95b58d42ee0f54912847da2a22e32e7c3a0be90b9d79eb011660e9a2d19ec.png" width="16" height="16" alt=""> [BackPedal](https://bizpeel.com/zh/project/backpedal-ltd) | $30K–&#8288;50K | ▲▲ | [@dunn27\_james](https://x.com/dunn27_james) · 150 | 一個線下服務，客户是從哪找到它的？ → [查看 7 個增長打法](https://bizpeel.com/zh/project/backpedal-ltd) |
 | 3 | <img src="https://bizpeel.com/media/d8/d80a6d0bbb2a00b4e05c0322df7ce9d03e7ce31ecb6b6f30e49f99187e0bf170.jpg" width="16" height="16" alt=""> [Pushouse](https://bizpeel.com/zh/project/pushouse) | $10K–&#8288;30K | ▼ | [@mrtrdgnn](https://x.com/mrtrdgnn) · 710 | 官網流量這麼小，客户從哪來？ → [查看 7 個增長打法](https://bizpeel.com/zh/project/pushouse) |
 | 4 | <img src="https://bizpeel.com/media/61/613e26217c3d446a101211600d6d1c45a17e43cd856cbceb4a60bda189604d31.png" width="16" height="16" alt=""> [ControlResell](https://bizpeel.com/zh/project/controlresell) | $10K–&#8288;30K | → | [@lyesbcb](https://x.com/lyesbcb) · 440 | 法國的 Vinted 賣家，最早是在哪裡看到 ControlResell 的？ → [查看 8 個增長打法](https://bizpeel.com/zh/project/controlresell) |
 | 5 | <img src="https://bizpeel.com/media/6b/6bb0b5e965464f3cfab6e270e3862ef5298c79ad3d22b388b7cc44046a388249.png" width="16" height="16" alt=""> [Cosmo](https://bizpeel.com/zh/project/cosmo) | &lt;&nbsp;$10K | ▼ | [@tartbuilds](https://x.com/tartbuilds) · 380 | Cosmo 只有創始人 Kendall 一個人在做，他在官網、X 和 YouTube 上各做了什麼？ → [查看 7 個增長打法](https://bizpeel.com/zh/project/cosmo) |
@@ -43,4 +43,4 @@
 
 [怎麼讀這張表](../README.zh-TW.md#怎麼讀這些表) · [全部分類](../README.zh-TW.md#按分類)
 
-數據截至 2026-12-14。表格內容 © BizPeel，註明出處即可連結或引用。代碼採用 [MIT 許可證](../LICENSE)。
+數據截至 2026-12-21。表格內容 © BizPeel，註明出處即可連結或引用。代碼採用 [MIT 許可證](../LICENSE)。

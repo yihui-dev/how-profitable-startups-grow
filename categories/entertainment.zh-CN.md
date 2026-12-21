@@ -9,8 +9,8 @@
 | # | 创&#8288;业&#8288;公&#8288;司 | MRR | 增&#8288;长 | 创&#8288;始&#8288;人 | 如&#8288;何&#8288;获&#8288;客&#8288;增&#8288;长？ |
 | --: | --- | --- | :-: | --- | --- |
 | 1 | <img src="https://bizpeel.com/media/03/03e4463708dac1d82a8e6abc3645ceab63fa3defd53fdaf45fc82654c23402a4.png" width="16" height="16" alt=""> [SoundBoost.ai (formerly Diktatorial)](https://bizpeel.com/zh/project/soundboost-ai-formerly-diktatorial) | $30K–&#8288;50K | ▲ | [@berkan\_cesur](https://x.com/berkan_cesur) · 7.7K | 哪些做法你可以照搬？ → [查看 6 个增长打法](https://bizpeel.com/zh/project/soundboost-ai-formerly-diktatorial) |
-| 2 | <img src="https://bizpeel.com/media/45/45a44699b937ecef2ea9ed9bd50b42416d09d0e470ff9f912e2b5ea60d5d6597.jpg" width="16" height="16" alt=""> [DeeVee](https://bizpeel.com/zh/project/deevee) | &lt;&nbsp;$10K | → | [@jiivadurai](https://x.com/jiivadurai) · 140 | 它试过哪些获客动作？ → [查看 3 个增长打法](https://bizpeel.com/zh/project/deevee) |
-| 3 | <img src="https://bizpeel.com/media/a1/a1fdc0e881d33c5300035ba11532a5eaca7eef4170ea1de733e17cb4dab9ec87.png" width="16" height="16" alt=""> [FastPrank](https://bizpeel.com/zh/project/fastprank) | &lt;&nbsp;$10K | → | — | 法国青少年愿意为整蛊图片付订阅费，FastPrank 在首页、定价和 TikTok 上各做了什么？ → [查看 5 个增长打法](https://bizpeel.com/zh/project/fastprank) |
+| 2 | <img src="https://bizpeel.com/media/45/45a44699b937ecef2ea9ed9bd50b42416d09d0e470ff9f912e2b5ea60d5d6597.jpg" width="16" height="16" alt=""> [DeeVee](https://bizpeel.com/zh/project/deevee) | &lt;&nbsp;$10K | ▲ | [@jiivadurai](https://x.com/jiivadurai) · 140 | 它试过哪些获客动作？ → [查看 3 个增长打法](https://bizpeel.com/zh/project/deevee) |
+| 3 | <img src="https://bizpeel.com/media/a1/a1fdc0e881d33c5300035ba11532a5eaca7eef4170ea1de733e17cb4dab9ec87.png" width="16" height="16" alt=""> [FastPrank](https://bizpeel.com/zh/project/fastprank) | &lt;&nbsp;$10K | ▼ | — | 法国青少年愿意为整蛊图片付订阅费，FastPrank 在首页、定价和 TikTok 上各做了什么？ → [查看 5 个增长打法](https://bizpeel.com/zh/project/fastprank) |
 | 4 | <img src="https://bizpeel.com/media/50/50a6368dd89110d06bac462d51c7886fe403e51d6437cf55cf10dd209b8b45ed.png" width="16" height="16" alt=""> [Avenue Ticketing](https://bizpeel.com/zh/project/avenue-ticketing-inc) | — | — | [@avenueticketHQ](https://x.com/avenueticketHQ) · 63 | 不收主办方的钱，它怎么拉到主办方？ → [查看 7 个增长打法](https://bizpeel.com/zh/project/avenue-ticketing-inc) |
 | 5 | <img src="https://bizpeel.com/media/0a/0a74c5ad8a4d329a5ffac8d4cf68cc17b392f91a7b1084c52651d8612d270260.png" width="16" height="16" alt=""> [Bluff AI](https://bizpeel.com/zh/project/bluff-ai) | — | — | [@jordanhodali](https://x.com/jordanhodali) · 110 | 一个能修图也能恶搞的 AI 小工具，Bluff AI 在首页、收费和创始人发帖上各做了什么？ → [查看 6 个增长打法](https://bizpeel.com/zh/project/bluff-ai) |
 | 6 | <img src="https://bizpeel.com/media/76/7647652e7a1e8d693022bcd03f02c351860d1ebef220ff2eda79d6270cd9a7d2.png" width="16" height="16" alt=""> [Climaxxing](https://bizpeel.com/zh/project/startclimaxxing-netlify-app) | — | — | [@paul67builds](https://x.com/paul67builds) · 7 | 什么样的定价与规则撑起了首月收入？ → [查看 2 个增长打法](https://bizpeel.com/zh/project/startclimaxxing-netlify-app) |
@@ -21,4 +21,4 @@
 
 [怎么读这张表](../README.zh-CN.md#怎么读这些表) · [全部分类](../README.zh-CN.md#按分类)
 
-数据截至 2026-12-14。表格内容 © BizPeel，注明出处即可链接或引用。代码采用 [MIT 许可证](../LICENSE)。
+数据截至 2026-12-21。表格内容 © BizPeel，注明出处即可链接或引用。代码采用 [MIT 许可证](../LICENSE)。

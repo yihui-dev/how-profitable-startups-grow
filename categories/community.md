@@ -19,4 +19,4 @@
 
 [How to read the table](../README.md#how-to-read-the-tables) · [All categories](../README.md#by-category)
 
-Data as of 2026-12-14. Table content © BizPeel, free to link to or quote with attribution. Code under the [MIT License](../LICENSE).
+Data as of 2026-12-21. Table content © BizPeel, free to link to or quote with attribution. Code under the [MIT License](../LICENSE).

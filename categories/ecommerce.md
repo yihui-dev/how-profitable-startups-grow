@@ -9,7 +9,7 @@
 | # | Startup | MRR | Growth | Builder | How it grows? |
 | --: | --- | --- | :-: | --- | --- |
 | 1 | <img src="https://bizpeel.com/media/fd/fd72c0bda5f16f9d8de77ce907fd432e00bd0c3a705a670ec9d1354280e2d4e6.png" width="16" height="16" alt=""> [Supliful](https://bizpeel.com/project/supliful) | ≥&nbsp;$100K | → | [@MartinLasmanis](https://x.com/MartinLasmanis) · 2.2K | If it's free, where does the money come from? → [See 7 growth plays](https://bizpeel.com/project/supliful) |
-| 2 | <img src="https://bizpeel.com/media/90/90d95b58d42ee0f54912847da2a22e32e7c3a0be90b9d79eb011660e9a2d19ec.png" width="16" height="16" alt=""> [BackPedal](https://bizpeel.com/project/backpedal-ltd) | $30K–&#8288;50K | → | [@dunn27\_james](https://x.com/dunn27_james) · 150 | How do customers find an offline service like this? → [See 7 growth plays](https://bizpeel.com/project/backpedal-ltd) |
+| 2 | <img src="https://bizpeel.com/media/90/90d95b58d42ee0f54912847da2a22e32e7c3a0be90b9d79eb011660e9a2d19ec.png" width="16" height="16" alt=""> [BackPedal](https://bizpeel.com/project/backpedal-ltd) | $30K–&#8288;50K | ▲▲ | [@dunn27\_james](https://x.com/dunn27_james) · 150 | How do customers find an offline service like this? → [See 7 growth plays](https://bizpeel.com/project/backpedal-ltd) |
 | 3 | <img src="https://bizpeel.com/media/d8/d80a6d0bbb2a00b4e05c0322df7ce9d03e7ce31ecb6b6f30e49f99187e0bf170.jpg" width="16" height="16" alt=""> [Pushouse](https://bizpeel.com/project/pushouse) | $10K–&#8288;30K | ▼ | [@mrtrdgnn](https://x.com/mrtrdgnn) · 710 | With so little site traffic, where do customers come from? → [See 7 growth plays](https://bizpeel.com/project/pushouse) |
 | 4 | <img src="https://bizpeel.com/media/61/613e26217c3d446a101211600d6d1c45a17e43cd856cbceb4a60bda189604d31.png" width="16" height="16" alt=""> [ControlResell](https://bizpeel.com/project/controlresell) | $10K–&#8288;30K | → | [@lyesbcb](https://x.com/lyesbcb) · 440 | Where do French Vinted sellers first come across ControlResell? → [See 8 growth plays](https://bizpeel.com/project/controlresell) |
 | 5 | <img src="https://bizpeel.com/media/6b/6bb0b5e965464f3cfab6e270e3862ef5298c79ad3d22b388b7cc44046a388249.png" width="16" height="16" alt=""> [Cosmo](https://bizpeel.com/project/cosmo) | &lt;&nbsp;$10K | ▼ | [@tartbuilds](https://x.com/tartbuilds) · 380 | Cosmo is a one-person company. What has founder Kendall done on the site, on X and on YouTube? → [See 7 growth plays](https://bizpeel.com/project/cosmo) |
@@ -43,4 +43,4 @@
 
 [How to read the table](../README.md#how-to-read-the-tables) · [All categories](../README.md#by-category)
 
-Data as of 2026-12-14. Table content © BizPeel, free to link to or quote with attribution. Code under the [MIT License](../LICENSE).
+Data as of 2026-12-21. Table content © BizPeel, free to link to or quote with attribution. Code under the [MIT License](../LICENSE).
